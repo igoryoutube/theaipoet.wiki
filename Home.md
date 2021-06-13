@@ -6,18 +6,18 @@ Index of Endpoints By Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
-|{URL}|{GET|POST|PATCH}|{LINK TO DOCS}|
+|{URL}|{GET-POST-PATCH}|{LINK TO DOCS}|
 
 ## Token Issuance Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
-|{URL}|{GET|POST|PATCH}|{LINK TO DOCS}|
+|{URL}|{GET-POST-PATCH}|{LINK TO DOCS}|
 
 ## Access Token Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
-|{URL}|{GET|POST|PATCH}|{LINK TO DOCS}|
+|{URL}|{GET-POST-PATCH}|{LINK TO DOCS}|
 
 ## Endpoint template
