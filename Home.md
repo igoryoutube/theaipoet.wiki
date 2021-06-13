@@ -21,3 +21,5 @@ Index of Endpoints By Service
 |{URL}|{GET-POST-PATCH}|{LINK TO DOCS}|
 
 ## Endpoint template
+
+[Endpoint documentation template](https://github.com/igoryoutube/theaipoet/wiki/Endpoint-Documentation-Template)
