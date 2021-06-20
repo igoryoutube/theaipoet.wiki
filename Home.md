@@ -6,7 +6,7 @@ Index of Endpoints By Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
-|/api/v1/poems/random|GET|{LINK TO DOCS}|
+|/api/v1/poems/random|GET|[Link to Docs](https://github.com/igoryoutube/theaipoet/wiki/Endpoint-Contract:-V1-Get-Random-Poem)|
 
 ## Token Issuance Service
 
