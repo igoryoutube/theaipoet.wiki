@@ -6,7 +6,7 @@ Index of Endpoints By Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
-|{URL}|{GET-POST-PATCH}|{LINK TO DOCS}|
+|/api/v1/poems/random|GET|{LINK TO DOCS}|
 
 ## Token Issuance Service
 
