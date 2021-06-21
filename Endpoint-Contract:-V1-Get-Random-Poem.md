@@ -1,6 +1,6 @@
 ## Description
 
-This endpoint retrieves a random poem from the Database.
+This endpoint retrieves a random poem from the poem database.
 
 ## Swimlane
 
