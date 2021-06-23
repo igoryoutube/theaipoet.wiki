@@ -2,7 +2,7 @@ Welcome to the theaipoet wiki!
 
 Index of Endpoints By Service
 
-## Poem Service
+## Poem Retrieval Service
 
 |Endpoint|Method|Documentation|
 |---|---|---|
